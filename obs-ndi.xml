@@ -33,7 +33,7 @@ add --device=/dev/dri (not tested yet)</Overview>
   <Category>GameServers: Tools: MediaApp:Video Status:Stable</Category>
   <WebUI>http://[IP]:[PORT:6901]/</WebUI>
   <TemplateURL/>
-  <Icon>https://obsproject.com/assets/images/new_icon_small-r.png</Icon>
+  <Icon>https://raw.githubusercontent.com/asparon/unraid-templates/main/images/obs-ndi-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
